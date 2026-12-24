@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chipforge"
+version = "0.1.0"
+description = "AI pipeline that designs and optimizes an INT8 matrix-multiply accelerator (an LLM-chip building block)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+evals = ["jupyter", "nbformat"]
+dev = ["pytest"]
+
+[project.scripts]
+chipforge = "chipforge.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["chipforge*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
