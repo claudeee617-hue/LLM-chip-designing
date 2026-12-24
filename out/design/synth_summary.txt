@@ -1,0 +1,18 @@
+Yosys generic synthesis (no target library, so no mm2 or mW yet): out/design/mat8_accel.sv
+=== mat8_accel ===
+        +----------Local Count, excluding submodules.
+        | 
+     4673 wires
+    78499 wire bits
+       25 public wires
+     1301 public wire bits
+        7 ports
+      772 port bits
+    28117 cells
+    10749   $_AND_
+     1040   $_DFFE_PN0P_
+        2   $_DFF_PN0_
+     2868   $_MUX_
+        9   $_NOT_
+     4338   $_OR_
+     9111   $_XOR_
